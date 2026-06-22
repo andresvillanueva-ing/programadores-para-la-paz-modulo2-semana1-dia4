@@ -1,84 +1,86 @@
 Matriz de criterios editoriales – Módulo 2 Semana 1 Día 4
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Andres Villanueva
+Fecha: 21/06/2026
+Nombre de la rama: andres_villanueva
 
 Revisa la propuesta que enviaste desde el formulario comunitario.
 
 1. Título del mensaje o propuesta:
 
-Respuesta:
+Respuesta: Veracidad en las noticias
 
 2. Narrativa digital:
 ¿Qué historia, necesidad o propósito comunitario comunica la propuesta?
 
-Respuesta:
+Respuesta: Antes de compartir o publicar una noticia verifica las fuentes de donde proviene
 
 3. Audiencia principal:
 Ejemplos: jóvenes, familias, líderes comunitarios, comunidad general, docentes, participantes del programa.
 
-Respuesta:
+Respuesta: comunidad general
 
 4. Propósito del mensaje:
 Ejemplos: informar, convocar, prevenir desinformación, promover convivencia, recoger propuestas, orientar a la comunidad.
 
-Respuesta:
+Respuesta: prevenir desinformacion
 
 5. Tono del mensaje:
 Ejemplos: informativo, respetuoso, pedagógico, preventivo, convocante, institucional, cercano.
 
-Respuesta:
+Respuesta: preventivo
 
 6. Llamado a la acción:
 ¿Qué debe hacer la persona que lee el mensaje?
 
-Respuesta:
+Respuesta: Consulta la información oficial antes de compartir mensajes en grupos comunitarios
 
 7. Lenguaje responsable y no estigmatizante:
 
 Marca con SÍ o NO.
 
 El mensaje evita insultos:
-Respuesta:
+Respuesta: si
 
 El mensaje evita generalizaciones sobre grupos:
-Respuesta:
+Respuesta: si
 
 El mensaje evita lenguaje alarmista:
-Respuesta:
+Respuesta: si
 
 El mensaje evita señalamientos sin evidencia:
-Respuesta:
+Respuesta: si 
 
 El mensaje evita ridiculizar o excluir:
-Respuesta:
+Respuesta: si 
 
 El mensaje promueve convivencia:
-Respuesta:
+Respuesta: si 
 
 8. Reglas editoriales mínimas:
 
 El mensaje tiene título claro:
-Respuesta:
+Respuesta: si 
 
 El mensaje tiene propósito comunitario:
-Respuesta:
+Respuesta: si 
 
 El mensaje tiene categoría adecuada:
-Respuesta:
+Respuesta: si 
 
 El mensaje usa lenguaje claro:
-Respuesta:
+Respuesta: si 
 
 El mensaje indica fuente cuando hace afirmaciones verificables:
-Respuesta:
+Respuesta: no 
 
 El mensaje puede publicarse sin revisión adicional:
-Respuesta:
+Respuesta: no 
 
 9. Mejora propuesta:
 
 Escribe una versión mejorada del mensaje aplicando lenguaje responsable, tono adecuado y llamado a la acción claro.
 
 Respuesta:
+considero que el mensaje maneja un lenguaje respetuoso, responsable, ademas, de un tono adecuado y llamado a la aacion; con una furte 
+inclinacion hacia evitar la desinformacion al publicar noticias sin verificar. 
